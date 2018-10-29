@@ -11,4 +11,10 @@ There are many houses which are haunted by scary bogeymen. This application serv
 Users can search houses and bogeymen and leave their comments.
 
 Use case diagram:
-[/images/Class Diagram.jpg]
+
+[[/images/Use Case Diagram.jpg]]
+
+
+Class diagram:
+
+[[/images/Class Diagram.jpg]]
